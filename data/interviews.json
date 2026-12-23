@@ -1,0 +1,91 @@
+{
+  "_note": "Eight structured buyer-proxy interviews. Each proxy is a role-based profile, not a named person or institution. Weights are 1-5 importance ratings captured with the same five-question guide.",
+  "criteria": ["predictability", "pay_for_use", "pilot_friendly", "procurement_ease", "coverage"],
+  "buyers": [
+    {
+      "id": "B1",
+      "role": "Chief Information Officer",
+      "band": "Large",
+      "budget_style": "Fixed annual IT budget approved a year ahead",
+      "max_annual_budget": 320000,
+      "stated_preference": "Annual",
+      "weights": {"predictability": 5, "pay_for_use": 1, "pilot_friendly": 1, "procurement_ease": 3, "coverage": 4},
+      "quote_summary": "Wants one contract that covers every campus and no surprise invoices."
+    },
+    {
+      "id": "B2",
+      "role": "Dean of Online Learning",
+      "band": "Mid",
+      "budget_style": "Program budget, can move funds between terms",
+      "max_annual_budget": 90000,
+      "stated_preference": "Cohort",
+      "weights": {"predictability": 3, "pay_for_use": 3, "pilot_friendly": 5, "procurement_ease": 2, "coverage": 2},
+      "quote_summary": "Would start with two online programs and expand only if completion improves."
+    },
+    {
+      "id": "B3",
+      "role": "Director of Procurement",
+      "band": "Large",
+      "budget_style": "Prefers fixed-fee contracts that avoid usage audits",
+      "max_annual_budget": 280000,
+      "stated_preference": "Annual",
+      "weights": {"predictability": 4, "pay_for_use": 2, "pilot_friendly": 1, "procurement_ease": 5, "coverage": 2},
+      "quote_summary": "Usage-based billing means monthly reconciliation the team cannot staff."
+    },
+    {
+      "id": "B4",
+      "role": "Associate Provost, Student Success",
+      "band": "Mid",
+      "budget_style": "Annual student-success fund with board reporting",
+      "max_annual_budget": 140000,
+      "stated_preference": "Annual",
+      "weights": {"predictability": 4, "pay_for_use": 2, "pilot_friendly": 2, "procurement_ease": 3, "coverage": 4},
+      "quote_summary": "Equity matters: every student should have access, not only pilot cohorts."
+    },
+    {
+      "id": "B5",
+      "role": "Director, Center for Teaching and Learning",
+      "band": "Small",
+      "budget_style": "Small grant-funded budget renewed each term",
+      "max_annual_budget": 45000,
+      "stated_preference": "Cohort",
+      "weights": {"predictability": 2, "pay_for_use": 4, "pilot_friendly": 5, "procurement_ease": 2, "coverage": 2},
+      "quote_summary": "Needs a low-risk pilot with a few gateway courses before asking for more."
+    },
+    {
+      "id": "B6",
+      "role": "VP of Academic Affairs, Community College",
+      "band": "Small",
+      "budget_style": "Tight operating budget, dislikes variable costs",
+      "max_annual_budget": 40000,
+      "stated_preference": "Cohort",
+      "weights": {"predictability": 5, "pay_for_use": 3, "pilot_friendly": 2, "procurement_ease": 4, "coverage": 2},
+      "quote_summary": "A fixed number of course sections per term is easier to defend than per-student fees."
+    },
+    {
+      "id": "B7",
+      "role": "Dean, School of Engineering",
+      "band": "Mid",
+      "budget_style": "Department budget, comfortable with metered cloud spend",
+      "max_annual_budget": 80000,
+      "stated_preference": "Seat",
+      "weights": {"predictability": 1, "pay_for_use": 5, "pilot_friendly": 4, "procurement_ease": 2, "coverage": 2},
+      "quote_summary": "Only wants to pay for students who actually use it during heavy problem-set weeks."
+    },
+    {
+      "id": "B8",
+      "role": "Online Program Manager",
+      "band": "Small",
+      "budget_style": "Per-program budget set each term",
+      "max_annual_budget": 30000,
+      "stated_preference": "Cohort",
+      "weights": {"predictability": 3, "pay_for_use": 4, "pilot_friendly": 4, "procurement_ease": 3, "coverage": 1},
+      "quote_summary": "Buys by program intake, so pricing per cohort maps to how budget is set."
+    }
+  ],
+  "plan_attributes": {
+    "Seat": {"predictability": 1, "pay_for_use": 5, "pilot_friendly": 4, "procurement_ease": 2, "coverage": 4},
+    "Cohort": {"predictability": 4, "pay_for_use": 3, "pilot_friendly": 5, "procurement_ease": 4, "coverage": 2},
+    "Annual": {"predictability": 5, "pay_for_use": 1, "pilot_friendly": 1, "procurement_ease": 3, "coverage": 5}
+  }
+}

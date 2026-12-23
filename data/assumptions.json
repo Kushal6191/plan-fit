@@ -1,0 +1,85 @@
+{
+  "_note": "Modeled planning assumptions for a portfolio exercise. Replace with measured vendor and payroll figures before using for a real offer.",
+  "costs": {
+    "inference_per_active_learner_month": 0.9,
+    "hosting_per_active_learner_month": 0.15,
+    "platform_fixed_per_account_year": 6000,
+    "support_hourly_rate": 85,
+    "csm_loaded_salary": 130000,
+    "onboarding_amortization_years": 3
+  },
+  "tiers": {
+    "Standard": {
+      "support_hours_year": 40,
+      "csm_fte": 0.05
+    },
+    "Plus": {
+      "support_hours_year": 120,
+      "csm_fte": 0.1
+    },
+    "Premium": {
+      "support_hours_year": 300,
+      "csm_fte": 0.25
+    }
+  },
+  "bands": {
+    "Small": {
+      "enrolled": 4000,
+      "activation_rate": 0.35,
+      "active_months": 8,
+      "tier": "Standard",
+      "onboarding_cost": 8000,
+      "cohorts": 10
+    },
+    "Mid": {
+      "enrolled": 12000,
+      "activation_rate": 0.3,
+      "active_months": 8,
+      "tier": "Plus",
+      "onboarding_cost": 15000,
+      "cohorts": 25
+    },
+    "Large": {
+      "enrolled": 35000,
+      "activation_rate": 0.25,
+      "active_months": 8,
+      "tier": "Premium",
+      "onboarding_cost": 30000,
+      "cohorts": 50
+    }
+  },
+  "plans": {
+    "Seat": {
+      "price_per_active_learner_month": 6.5
+    },
+    "Cohort": {
+      "price_per_cohort_term": 3000,
+      "cohort_size": 100,
+      "terms_per_year": 2,
+      "cohort_activation_rate": 0.6,
+      "active_months_per_term": 4
+    },
+    "Annual": {
+      "price_by_band": {
+        "Small": 90000,
+        "Mid": 190000,
+        "Large": 380000
+      }
+    }
+  },
+  "renewals": {
+    "Seat": {
+      "logo_retention": 0.8,
+      "expansion": 0.08
+    },
+    "Cohort": {
+      "logo_retention": 0.85,
+      "expansion": 0.15
+    },
+    "Annual": {
+      "logo_retention": 0.9,
+      "expansion": 0.05
+    }
+  },
+  "margin_target": 0.65
+}

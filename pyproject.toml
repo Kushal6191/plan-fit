@@ -1,0 +1,7 @@
+[project]
+name = "plan-fit"
+version = "1.0.0"
+description = "Pricing and renewal model for an AI learning partner sold to universities"
+requires-python = ">=3.11"
+authors = [{ name = "Kushal Swaraj Ankush" }]
+license = { text = "MIT" }
