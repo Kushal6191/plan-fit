@@ -1,5 +1,12 @@
 # Plan Fit
 
+**Problem:** Which pricing plan should an AI learning product lead with for small, mid and large universities?  
+**What I built:** A pricing and margin model with a dashboard, an Excel version and a check against eight buyer profiles.  
+**Result:** 6 of 9 plan and size combinations reach a 65% margin, but none of the 8 buyers has a workable offer. Fixed support cost, not AI cost, is what blocks the sale.  
+**Data:** Modeled costs and proxy buyer interviews.
+
+![Plan Fit pricing dashboard](docs/screenshot.png)
+
 A pricing and renewal model for an AI learning partner sold to universities.
 It answers one product question: **which offer should we lead with in each
 enrollment band, given what buyers want and what it costs us to deliver?**
