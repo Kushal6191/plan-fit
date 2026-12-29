@@ -1,5 +1,7 @@
 # Plan Fit
 
+**[Try the live demo](https://kushalankush-plan-fit.streamlit.app/)** (free hosting: if it is asleep, press the wake button and wait about a minute)
+
 **Problem:** Which pricing plan should an AI learning product lead with for small, mid and large universities?  
 **What I built:** A pricing and margin model with a dashboard, an Excel version and a check against eight buyer profiles.  
 **Result:** 6 of 9 plan and size combinations reach a 65% margin, but none of the 8 buyers has a workable offer. Fixed support cost, not AI cost, is what blocks the sale.  
